@@ -1,4 +1,12 @@
+## 1.1.9
+
+### Changed
+
+- Bump [lbc](https://github.com/etienne-hd/lbc) version from `1.2.2` to `1.2.3`.
+
 ## 1.1.8
+
+### Changed
 
 - Bump [lbc](https://github.com/etienne-hd/lbc) version from `1.2.1` to `1.2.2`.
 

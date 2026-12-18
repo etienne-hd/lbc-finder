@@ -170,15 +170,15 @@ wheels = [
 
 [[package]]
 name = "lbc"
-version = "1.2.2"
+version = "1.2.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "curl-cffi" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a8/cb/8c33cc38df48674a038cd0d0aad40642bc21540ce7f841d1cdbfbee4fc25/lbc-1.2.2.tar.gz", hash = "sha256:1d820a1172d73d5093e13f66b1afcc7632f89584dc01fa31cb0f4143ec1c45ee", size = 18053, upload-time = "2026-12-10T10:36:25.76Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ee/42/99124db7d2d504c72a88771b6dd0fe1ec0b336ff5ff908e3ba167e0613ab/lbc-1.2.3.tar.gz", hash = "sha256:ead5734f2d1c0a867cf3cd9ce6f085dcacb78dc56b1ac38c09dc58ac68c77382", size = 16783, upload-time = "2026-12-18T14:07:03.774Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d2/77/347ea756e262d5b14ef4d9f6e4add4d4af4fda3a3688bb91f4e152924db2/lbc-1.2.2-py3-none-any.whl", hash = "sha256:2ddacce446bab9d22df702b6949a30269e6606ac8563725945cec194800001a5", size = 21539, upload-time = "2026-12-10T10:36:24.771Z" },
+    { url = "https://files.pythonhosted.org/packages/87/ca/422f18edc44ff6208df70750217cb27dcbbc18f716ffe48f74b5d8445729/lbc-1.2.3-py3-none-any.whl", hash = "sha256:b577174ff796f4c00a91e11a1733283b8caebf2f962785aa8bf1963f4f103268", size = 21411, upload-time = "2026-12-18T14:07:02.379Z" },
 ]
 
 [[package]]
@@ -190,7 +190,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "lbc", specifier = "==1.2.2" }]
+requires-dist = [{ name = "lbc", specifier = "==1.2.3" }]
 
 [[package]]
 name = "pycparser"
